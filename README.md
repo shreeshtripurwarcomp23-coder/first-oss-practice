@@ -1,1 +1,3 @@
-# first-oss-practice
+# First OSS Practice
+
+Learning Git and GitHub workflow.
